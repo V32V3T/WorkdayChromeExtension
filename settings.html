@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Settings - Workday Autofill</title>
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Resume Settings</h1>
+            <p>Update your resume data for automatic form filling</p>
+        </header>
+
+        <form id="resumeForm" class="resume-form">
+            <!-- Personal Information -->
+            <section class="form-section">
+                <h2>Personal Information</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+
+                <h3>Address</h3>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="street">Street Address</label>
+                        <input type="text" id="street" name="street" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="city">City</label>
+                        <input type="text" id="city" name="city" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="state">State</label>
+                        <input type="text" id="state" name="state" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="zip">ZIP Code</label>
+                        <input type="text" id="zip" name="zip" required>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Education -->
+            <section class="form-section">
+                <h2>Education</h2>
+                <div id="educationContainer">
+                    <div class="education-entry">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="school1">School/University</label>
+                                <input type="text" id="school1" name="school1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="degree1">Degree</label>
+                                <input type="text" id="degree1" name="degree1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="graduationDate1">Graduation Date (MM/YYYY)</label>
+                                <input type="text" id="graduationDate1" name="graduationDate1" placeholder="05/2020" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="gpa1">GPA</label>
+                                <input type="text" id="gpa1" name="gpa1" placeholder="3.8">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" id="addEducation" class="btn btn-secondary">+ Add Education</button>
+            </section>
+
+            <!-- Experience -->
+            <section class="form-section">
+                <h2>Work Experience</h2>
+                <div id="experienceContainer">
+                    <div class="experience-entry">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="company1">Company</label>
+                                <input type="text" id="company1" name="company1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="position1">Position</label>
+                                <input type="text" id="position1" name="position1" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="startDate1">Start Date (MM/YYYY)</label>
+                                <input type="text" id="startDate1" name="startDate1" placeholder="06/2020" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="endDate1">End Date (MM/YYYY)</label>
+                                <input type="text" id="endDate1" name="endDate1" placeholder="12/2023">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="description1">Job Description</label>
+                            <textarea id="description1" name="description1" rows="4" required></textarea>
+                        </div>
+                    </div>
+                </div>
+                <button type="button" id="addExperience" class="btn btn-secondary">+ Add Experience</button>
+            </section>
+
+            <!-- Social Media -->
+            <section class="form-section">
+                <h2>Social Media & Links</h2>
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="linkedin">LinkedIn Profile</label>
+                        <input type="url" id="linkedin" name="linkedin" placeholder="https://linkedin.com/in/yourprofile">
+                    </div>
+                    <div class="form-group">
+                        <label for="github">GitHub Profile</label>
+                        <input type="url" id="github" name="github" placeholder="https://github.com/yourusername">
+                    </div>
+                    <div class="form-group">
+                        <label for="portfolio">Portfolio/Website</label>
+                        <input type="url" id="portfolio" name="portfolio" placeholder="https://yourportfolio.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="twitter">Twitter/X Profile</label>
+                        <input type="url" id="twitter" name="twitter" placeholder="https://twitter.com/yourusername">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Skills -->
+            <section class="form-section">
+                <h2>Skills</h2>
+                <div class="form-group">
+                    <label for="skills">Skills (comma-separated)</label>
+                    <textarea id="skills" name="skills" rows="3" placeholder="JavaScript, Python, React, Node.js, SQL, Git"></textarea>
+                </div>
+            </section>
+
+            <!-- Languages -->
+            <section class="form-section">
+                <h2>Languages</h2>
+                <div class="form-group">
+                    <label for="languages">Languages (comma-separated)</label>
+                    <textarea id="languages" name="languages" rows="2" placeholder="English (Native), Spanish (Conversational)"></textarea>
+                </div>
+            </section>
+
+            <!-- Save Button -->
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">Save Resume Data</button>
+                <button type="button" id="resetBtn" class="btn btn-secondary">Reset to Default</button>
+            </div>
+        </form>
+
+        <div id="statusMessage" class="status-message"></div>
+    </div>
+
+    <script src="settings.js"></script>
+</body>
+</html>

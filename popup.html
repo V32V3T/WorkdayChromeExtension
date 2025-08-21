@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workday Resume Autofill</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Workday Resume Autofill</h1>
+            <p>Automatically fill job applications with your resume data</p>
+        </div>
+        
+        <div class="status-section">
+            <div class="status-indicator" id="statusIndicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Ready</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="autofillBtn" class="btn btn-primary">
+                <span class="btn-icon">📝</span>
+                Autofill Form
+            </button>
+            
+            <button id="settingsBtn" class="btn btn-secondary">
+                <span class="btn-icon">⚙️</span>
+                Settings
+            </button>
+            
+            <button id="debugBtn" class="btn btn-secondary">
+                <span class="btn-icon">🔍</span>
+                Debug Fields
+            </button>
+        </div>
+
+        <div class="resume-preview">
+            <h3>Resume Data</h3>
+            <div class="data-grid">
+                <div class="data-item">
+                    <label>Name:</label>
+                    <span id="resumeName">Not loaded</span>
+                </div>
+                <div class="data-item">
+                    <label>Email:</label>
+                    <span id="resumeEmail">Not loaded</span>
+                </div>
+                <div class="data-item">
+                    <label>Phone:</label>
+                    <span id="resumePhone">Not loaded</span>
+                </div>
+                <div class="data-item">
+                    <label>LinkedIn:</label>
+                    <span id="resumeLinkedIn">Not set</span>
+                </div>
+                <div class="data-item">
+                    <label>GitHub:</label>
+                    <span id="resumeGitHub">Not set</span>
+                </div>
+                <div class="data-item">
+                    <label>Experience:</label>
+                    <span id="resumeExperience">Not loaded</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <small>Click "Autofill Form" to populate the current Workday application</small>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
